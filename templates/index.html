@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>CareerCompass - Find Your Perfect Career Path</title>
+    <link rel="stylesheet" href="/static/styles.css">
+</head>
+<body>
+    <div class="container">
+        <!-- Header Section -->
+        <div class="header">
+            <div class="compass-icon">🧭</div>
+            <h1>CareerCompass</h1>
+            <p>Discover your perfect career path based on your unique skills and interests</p>
+        </div>
+
+        <!-- Form Card -->
+        <div class="form-card">
+            <form id="careerForm">
+                <!-- Skills Input -->
+                <div class="form-group">
+                    <label for="skills">Your Skills 💼</label>
+                    <input 
+                        type="text" 
+                        id="skills" 
+                        placeholder="e.g., programming, communication, design, problem solving"
+                        required
+                    >
+                    <div class="helper-text">Separate multiple skills with commas</div>
+                </div>
+
+                <!-- Interests Input -->
+                <div class="form-group">
+                    <label for="interests">Your Interests ❤️</label>
+                    <input 
+                        type="text" 
+                        id="interests" 
+                        placeholder="e.g., technology, art, helping people, business"
+                        required
+                    >
+                    <div class="helper-text">Separate multiple interests with commas</div>
+                </div>
+
+                <!-- Education Select -->
+                <div class="form-group">
+                    <label for="education">Education Level 🎓</label>
+                    <select id="education" required>
+                        <option value="">Select your education level</option>
+                        <option value="high school">High School</option>
+                        <option value="associate">Associate Degree</option>
+                        <option value="bachelor">Bachelor's Degree</option>
+                        <option value="master">Master's Degree</option>
+                        <option value="phd">PhD</option>
+                        <option value="bootcamp">Bootcamp/Certificate</option>
+                        <option value="self-taught">Self-Taught</option>
+                    </select>
+                </div>
+
+                <!-- Submit Button -->
+                <button type="submit" class="submit-btn">
+                    Find My Career Path 🚀
+                </button>
+            </form>
+        </div>
+
+        <!-- Loading Spinner -->
+        <div class="loading" id="loading">
+            <div class="spinner"></div>
+            <p style="margin-top: 20px; color: white; font-size: 1.2em;">Finding your perfect matches...</p>
+        </div>
+
+        <!-- Results Container -->
+        <div id="results"></div>
+    </div>
+
+    <!-- JavaScript -->
+    <script src="/static/script.js"></script>
+</body>
+</html>
